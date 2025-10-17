@@ -1,0 +1,4 @@
+ANTHROPIC_BASE_URL=https://agentrouter.org/
+ANTHROPIC_API_KEY=sk-
+ANTHROPIC_AUTH_TOKEN=sk-
+
